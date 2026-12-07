@@ -2,6 +2,10 @@
 
 Extensión para GNOME Shell 50 que muestra el uso de CPU, memoria, red y GPU AMD, además de la hora y el clima de Valdivia.
 
+## Captura
+
+![Widget Estado del sistema en el escritorio](captura-estado-del-sistema.png)
+
 ## Instalación
 
 Descarga [`desktop-stats@codex.local.shell-extension.zip`](desktop-stats@codex.local.shell-extension.zip) y ejecuta:
