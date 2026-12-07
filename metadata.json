@@ -1,0 +1,7 @@
+{
+  "uuid": "desktop-stats@codex.local",
+  "name": "Estado del sistema",
+  "description": "Panel de escritorio para ver CPU, memoria, red, GPU, hora y clima de Valdivia.",
+  "shell-version": ["50"],
+  "version": 4
+}
